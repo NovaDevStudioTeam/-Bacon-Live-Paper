@@ -1,4 +1,4 @@
-![Bacon Live Paper Banner](assets/branding/banner.png)
+![Bacon Live Paper Banner]([assets/branding/banner.png](https://jumpshare.com/s/IYPpLrlhweguyfM8s42v))
 
 # 🥓 Bacon Live Paper
 
