@@ -1,4 +1,4 @@
-![Bacon Live Paper Banner]([https://jumpshare.com/s/IYPpLrlhweguyfM8s42v])
+![Bacon Live Paper Banner]([Bacon.png])
 
 # 🥓 Bacon Live Paper
 
