@@ -1,41 +1,64 @@
-![Bacon Live Paper Banner]([Bacon.png])
+<div align="center">
 
-# 🥓 Bacon Live Paper
+<img src="Bacon.png" alt="Bacon Live Paper Banner" width="550">
 
-**Live Wallpapers. Your Way.**
+# Bacon Live Paper
 
-Bacon Live Paper is a Windows live wallpaper application built with C#. It lets you bring your desktop to life using videos, animations and interactive wallpapers.
+**Next-Generation Desktop Personalization for Windows**
 
-The goal is to make it easy to find, use and create custom live wallpapers, all in one place.
+[![Website](https://img.shields.io/badge/Website-baconpaper.unaux.com-blue?style=for-the-badge)](https://baconpaper.unaux.com/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#)
+[![Built With](https://img.shields.io/badge/Built%20With-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](#)
+[![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)](#)
 
-### 🌐 Official Website
+[Official Website](https://baconpaper.unaux.com/) • [Features](#-core-features) • [Studio](#-bacon-live-paper-studio) • [Roadmap](#-development-status)
 
-**https://baconpaper.unaux.com/**
-
-### ✨ What is Bacon Live Paper?
-
-Bacon Live Paper is being developed to give Windows users more freedom over how their desktop looks and feels.
-
-Planned support includes:
-
-- **MP4** – Use videos as live wallpapers.
-- **HTML** – Interactive wallpapers built with HTML, CSS and JavaScript.
-- **JSON** – Animated and customizable wallpapers.
-- **GIF** – Animated backgrounds.
-- **Custom Wallpapers** – Create your own wallpapers with Bacon Live Paper Studio.
-- **Multi-Monitor** – Customize multiple displays.
-
-### 🎨 Make Your Own Wallpapers
-
-Bacon Live Paper will also have a separate creation application called **Bacon Live Paper Studio**, where users can build, customize, preview and export their own wallpapers.
-
-### 🚧 Development
-
-Bacon Live Paper is currently under development. More information, screenshots and updates will be posted as the project progresses.
+</div>
 
 ---
 
-**Bacon Live Paper**  
-*Live Wallpapers. Your Way.* 🥓
+## Overview
 
-[Visit the Official Website](https://baconpaper.unaux.com/)
+**Bacon Live Paper** is a lightweight, high-performance live wallpaper engine for Windows built natively in **C#**. Designed to give users complete control over their desktop environment, it brings static screens to life through smooth video playback, real-time animations, and interactive web-based backgrounds—all managed from a single, intuitive hub.
+
+---
+
+## Core Features
+
+| Format / Feature | Description |
+| :--- | :--- |
+| **MP4 Video** | Set high-definition videos as seamless, looping desktop wallpapers. |
+| **HTML / CSS / JS** | Run interactive, web-driven wallpapers that respond to user input. |
+| **JSON Engine** | Load lightweight, customizable, and data-driven animated scenes. |
+| **GIF Support** | Easily apply animated GIFs as quick desktop backgrounds. |
+| **Multi-Monitor** | Configure and manage independent wallpapers across multiple displays. |
+
+---
+
+## Bacon Live Paper Studio
+
+Alongside the main wallpaper engine, **Bacon Live Paper Studio** is a dedicated companion creation suite. Built for creators and everyday users alike, Studio provides an all-in-one workspace to:
+
+* **Build** custom live wallpapers from scratch without complex setup.
+* **Customize** animations, interactive elements, and playback settings.
+* **Preview** changes in real time before deploying to your desktop.
+* **Export** finished projects into shareable packages ready for Bacon Live Paper.
+
+---
+
+## Development Status
+
+Bacon Live Paper and Bacon Live Paper Studio are currently in active development. Core engine architecture, format rendering pipelines, and UI workflows are being built out ahead of initial public releases.
+
+Follow project progress, view upcoming screenshots, and stay informed on release announcements via the official portal:
+
+👉 **[Visit the Official Website](https://baconpaper.unaux.com/)**
+
+---
+
+<div align="center">
+
+**Bacon Live Paper** — *Live Wallpapers. Your Way.*  
+© 2026 NovaDevStudioTeam
+
+</div>
